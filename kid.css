@@ -1,0 +1,252 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #f6efe8;
+}
+.pd{
+    width: 100%;
+    /* height: 400px; */
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: auto;
+}
+.pd_div{
+    max-width: 293px;
+    width: 100%;
+    height: 413px;
+    border: 1px solid lightgray;
+    margin: auto;
+    overflow: hidden;
+    /* border-radius: 30px; */
+    /* display: flex; */
+
+}
+.pd_div button{
+    margin-top: 14px;
+    width: 100%;
+    border: none;
+    height: 35px;
+    /* margin-left: 45px; */
+    background-color: #c8a165;
+}
+.pd_div img{
+    max-width: 314px;
+   width: 100%;
+    /* height: 300px;  */
+    margin: auto;
+
+    transition: 1.3s;
+    transition-timing-function: ease-in-out;
+}
+.pd_div img:hover{
+    transform: scale(1.03);
+}
+.pd_div h4{
+    margin: auto;
+    margin-left: 11px;
+        font-size: 16px;
+}
+.p_tag del{
+      font-size: 16px;
+    /* margin-left: 104px; */
+    color: gray;
+}
+
+.p_tag p{
+    margin: auto;
+    font-size: 16px;
+    /* color: rgba(135, 139, 142, 0.838); */
+    margin-left: 15px;
+}
+.p_tag{
+    width: 85px;
+    height: 20px;
+    /* border: 1px solid red; */
+    /* margin: auto; */
+}
+
+.p_tag h6 {
+ margin-top: 35px;
+ font-size: 16px;
+ /* background-color: white; */
+ color: rgb(133, 129, 129);
+ /* margin-left: 5px; */
+ border-radius: 30px;
+  color: orange;
+}
+
+.cart{
+    width: 147px;
+    height: 27px;
+    /* border: 1px solid  gray; */
+    box-shadow: 1px 1px 2px grey;
+    /* margin: auto; */
+}
+.cart p{
+    margin: auto;
+    color: black;
+}
+.null_div{
+    width: 100%;
+    height: 45px;
+}
+.buy{
+    width: 148px;
+    height: 27px;
+    font-size: 20px;
+}
+.items{
+  width: 249px;
+  height: 30px;
+  /* border: 1px solid green; */
+  /* margin-top: 440px; */
+  /* border-radius: 20px; */
+  /* margin: auto; */
+  display: flex;
+  justify-content: space-evenly;
+  /* align-items: center; */
+  margin: auto;
+  margin-top: 16px;
+}
+.main_div{
+    max-width: 810px;
+    width: 100%;
+    height: 500px;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #c8a165;
+    position: fixed;
+    top: 14px;
+    left: 200px;
+}
+.pop{
+    width: 320px;
+    height: 450px;
+    border: 1px solid #dad3d3;
+    margin-top: 24px;
+}
+.img_div{
+    width: 200px;
+    height: 214px;
+    /* border: 1px solid blue; */
+    margin: auto;
+}
+.main_div img{
+    width: 200px;
+    
+}
+.aureva{
+    width: 309px;
+    height: 65px;
+    /* border: 1px solid red; */
+
+    margin: auto;
+    margin-top: 70px;
+}
+.aureva h2{
+    margin: auto;
+    margin-left: 39px;
+}
+.bill{
+    width: 309px;
+    height: 60px;
+    /* border: 1px solid; */
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+}
+.pop h1{
+    margin: auto;
+    text-align: center;
+    color: black;
+    /* border: 1px solid; */
+    padding: 23px;
+}
+.name{
+    width: 297px;
+    height: 34px;
+    /* border: 1px solid black; */
+    margin: auto;
+    border-radius: 8px;
+    margin-top: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.name input{
+    width: 290px;
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid black;
+    outline: none;
+
+}
+.lastname{
+    width: 290px;
+    height: 40px;
+    /* border: 1px solid green; */
+}
+.buttons{
+    width: 295px;
+    height: 35px;
+    /* border: 1px solid red; */
+    margin: auto;
+    margin-top: 19px;
+    border-radius: 7px;
+}
+button a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.buttons button{
+    width: 297px;
+    height: 35px;
+    border-radius: 7px;
+}
+.pop p{
+    margin: auto;
+}
+.p_tag{
+    width: 190px;
+    height: 45px;
+    border: 1px solid transparent;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.p_tag a{
+    font-size: 22px;
+}
+.quantity{
+    width: 115px;
+    height: 40px;
+    /* border: 1px solid red; */
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+.quantity button{
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+}
+.main_div .svgs{
+    /* margin-left: 30px; */
+        position: fixed;
+    margin-left: 367px;
+    margin-top: 13px;
+    width: 30px;
+    height: 22px;
+    color: black;
+}
+.side_arrow svg{
+        width: 41px;
+    height: 22px;
+}

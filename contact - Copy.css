@@ -1,0 +1,521 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    /* background-color: white; */
+    color: black;
+        /* top: 124px; */
+    /* position: fixed; */
+}
+
+/* Page */
+.page{
+    /* border: 1px solid red; */
+    background:#f6efe8;
+    color:black;
+}
+
+/* CONTACT AREA */
+.contact-box{
+    padding:70px 10%;
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+/* LEFT TEXT */
+.info{
+    /* flex:1; */
+    min-width:280px;
+}
+
+.info h1{
+    font-size:38px;
+    color:black;
+    margin-bottom:15px;
+}
+
+.info p{
+    color:black;
+    line-height:26px;
+    margin-bottom:20px;
+}
+
+.details div{
+    margin-bottom:10px;
+    /* color: aqua; */
+}
+/* FORM */
+.form-box{
+    width: 426px;
+    /* border: 1px solid red; */
+
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:12px;
+}
+
+.form-box input,
+.form-box textarea{
+    /* border: 1px solid red; */
+    width:100%;
+    padding:9px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:6px;
+    background:white;
+    color:black;
+    outline:none;
+}
+
+.form-box button{
+    width:100%;
+    padding:12px;
+    /* border: 1px solid red; */
+    /* border:none; */
+    border-radius:6px;
+    background:#f6efe8;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.form-box button:hover{
+    background:white;
+}
+
+/* NEWSLETTER */
+.newsletter{
+    /* background:#f6efe8; */
+    /* border: 1px solid red; */
+    /* border: 3px solid red; */
+    color: #1b1b1b;
+    padding:50px 10%;
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:space-between;
+    align-items:center;
+    background-color: white;
+}
+
+.news-form{
+    /* border: 1px solid red; */
+    display:flex;
+    gap:10px;
+}
+
+.news-form input{
+    /* border: 1px solid red; */
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+.news-form button{
+    padding:10px 20px;
+    border:none;
+    background:black;
+    color:#f6efe8;
+    border-radius:5px;
+}
+
+/* FOOTER STYLE */
+.bottom-box{
+    /* border: 1px solid red; */
+    padding:60px 10%;
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    /* background-color: black; */
+    /* color: white; */
+}
+
+/* BRAND */
+.brand{
+    /* flex:1; */
+    /* display: flex; */
+    /* border: 1px solid red; */
+    min-width:240px;
+}
+
+.brand h2{
+    color: black;
+    margin-bottom:10px;
+}
+
+.brand p{
+    color:black;
+}
+
+/* SOCIAL */
+.social{
+    /* border: 1px solid red; */
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.icon{
+    width:40px;
+    height:40px;
+    border: 1px solid black;
+    /* background:rgb(166, 163, 163); */
+    color:black;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    /* font-weight:bold; */
+}
+.icon a svg {
+    margin-top: -4px;
+}
+.icon:hover{
+    background-color: rgb(107, 103, 103);
+    /* color: white; */
+}
+.icon a svg:hover{
+    color: #f6efe8;
+}
+
+/* LINKS */
+.links{
+    /* border: 1px solid red; */
+    /* flex:1; */
+    min-width:160px;
+}
+.links p{
+  color: black;
+}
+
+.links h3{
+    margin-bottom:10px;
+}
+
+.links div{
+    margin-bottom:8px;
+    color:black;
+}
+
+.products{
+    /* flex:1; */
+    min-width:160px;
+    /* border: 1px solid red; */
+    /* display: flex; */
+    gap: 0px;
+}
+.products p{
+  color: black;
+}
+
+.products h3{
+    margin-bottom:10px;
+}
+
+.products div{
+    margin-bottom:8px;
+    color:black;
+}
+
+
+.copy{
+    background:black;
+    padding:15px;
+    text-align:center;
+    font-size:14px;
+    color:#f6efe8;
+}
+
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:55px;
+    height:55px;
+    /* border: 1px solid red; */
+    background:white;
+    color:lightgray;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+    cursor:pointer;
+    /* border: 1px solid black; */
+}
+.whatsapp svg{
+    /* color: rgb(34, 146, 34); */
+    color: green;
+    width: 24px;
+    height: 19px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.contact-box{
+    padding:40px 5%;
+}
+
+.newsletter{
+    padding:40px 5%;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.bottom-box{
+    padding:40px 5%;
+}
+
+}
+@media(max-width:375px) {
+    .whatsapp{
+        margin-right: -20px;
+    }
+    .news-form button{
+                margin-top: 53px;
+        margin-left: -81px;
+    }
+   
+  
+}
+.call{
+    color: red;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+.nav_bar{
+    width: 100%;
+    height: 60px;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    background-color: #f6efe8;
+    /* position: fixed; */
+}
+
+.a_tag .ul {
+    width: 100%;
+    height: 39px;
+  /* border: 1px solid red; */
+  display: flex;
+  /* gap: 4px; */
+  gap: 26px;
+  margin-top: 20px;
+  text-decoration: none;
+  color: black;
+  list-style-type: none;
+  font-size: 19px;
+
+}
+.a_tag .ul a    {
+    /* color: green; */
+    text-decoration: none;
+    list-style-type: none;
+}
+.a_tag .ul a:hover{
+    background-color: #f6efe8;
+    color: black;
+    border: black;
+}
+
+.a_tag ul li,a{
+  color: black;
+  text-decoration: none;
+}
+.a_tag li:hover{
+    color: rgb(130, 130, 130);
+}
+.a_tag{
+    width: 406px;
+    height: 60px;
+    border: 1px solid transparent;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    background-color: #f6efe8;
+}
+.list{
+    width: 49px;
+    height: 25px;
+    margin-top: 18px;
+    display: none;
+}
+
+.contact_icon{
+    width: 184px;
+    height: 40px;
+    border: 1px solid  transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    margin: auto;
+}
+.contact_icon_svg{
+  width: 66px;
+  height: 40px;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact_icon_p{
+  width: 50px;
+  height: 40px;
+  border: 1px solid transparent ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* margin-top: 21px; */
+}
+.contact_icon svg{
+    width: 92px;
+    height: 23px;
+    margin: auto;
+    /* margin-left: 20px; */
+}
+.contact_icon p{
+        /* margin: auto; */
+    font-size: 19px;
+}
+
+.a_tag h1{
+    margin: auto;
+}
+
+.dropdown{
+    width: 104px;
+    height: 50px;
+    border: 1px solid transparent;
+    color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: -13px;
+}
+.dropdown svg{
+    width: 16px;
+    height: 16px;
+}
+.dropdown:hover{
+    color: rgb(130, 130, 130);
+}
+
+.contact_icon_p svg{
+    margin-top: 9px;
+    margin-right: 20px;
+}
+
+
+
+.cat_drop{
+    width: 134px;
+    height: 134px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    position: fixed;
+    top: 55px;
+    left: 590px;
+    display: flex;
+    flex-direction: column;
+    background-color: #a3794f;
+    display: none;
+}
+.catttt{
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.catttt a{
+    text-decoration: none;
+    /* color: red; */
+    color: black;
+}
+.catttt:hover{
+    background-color: rgba(255, 255, 255,0.5);
+}
+.catttt a:hover{
+    color:#a3794f;
+}
+.mn2222{
+    width: 30px;
+    height: 40px;
+    position: sticky;
+    top: 6px;
+    right:20px;
+    display: none;
+}
+
+@media screen and (max-width:768px) {
+    .a_tag .ul a {
+        display: none;
+    }
+    .dropdown svg{
+        display: none;
+    }
+    .dropdown{
+        display: none;
+    }
+    .a_tag .ul{
+        display: none;
+    }
+    .contact_icon{
+        display: none;
+    }
+    .a_tag{
+        width: 40px;
+    }
+    .mn2222{
+        display: block;
+    }
+    .gery_drop{
+        display: block;
+    }
+    .catsss{
+        display: block;
+    }
+    
+    
+}
+@media screen and (max-width:425px){
+    .a_tag{
+        width: 2px;
+    }
+}
+.gery_drop{
+    width: 140px;
+    height: 170px;
+    border: 1px solid lightgray;
+    /* display: none; */
+    border-radius: 10px;
+    position: fixed;
+    right: 8px;
+    top: 58px;
+    display: none;
+}
+.catsss{
+    width: 140px;
+    height: 35px;
+    /* border: 1px solid red; */
+    border-radius: 10px;
+    background-color: #f6efe8;
+}
+.catsss a{
+    color: black;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    margin-top: 6px;
+}
+

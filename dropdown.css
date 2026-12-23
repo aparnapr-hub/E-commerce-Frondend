@@ -1,0 +1,110 @@
+.body{
+    margin: 0;
+    font-family: sans-serif;
+}
+.nav_bar{
+    width: 100%;
+    height: 60px;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #f6efe8;
+    /* position: fixed; */
+}
+
+.a_tag .ul {
+    width: 100%;
+    height: 39px;
+  /* border: 1px solid red; */
+  display: flex;
+  /* gap: 4px; */
+  gap: 26px;
+  margin-top: 20px;
+  text-decoration: none;
+  color: black;
+  list-style-type: none;
+
+}
+.a_tag .ul a    {
+    /* color: green; */
+    text-decoration: none;
+    list-style-type: none;
+}
+.a_tag .ul a:hover{
+    background-color: #f6efe8;
+    color: black;
+    border: black;
+}
+
+.a_tag ul li,a{
+  color: black;
+  text-decoration: none;
+}
+.a_tag{
+    width: 406px;
+    height: 60px;
+    /* border:  1px solid red; */
+    border: 1px solid ;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    background-color: #f6efe8;
+}
+
+
+.contact_icon{
+    width: 184px;
+    height: 40px;
+    /* border: 1px solid ; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    margin: auto;
+}
+.contact_icon_svg{
+  width: 66px;
+  height: 40px;
+  /* border: 1px solid ; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact_icon_p{
+  width: 50px;
+  height: 40px;
+  /* border: 1px solid ; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* margin-top: 21px; */
+}
+.contact_icon svg{
+    width: 92px;
+    height: 23px;
+    margin: auto;
+}
+.contact_icon p{
+        /* margin: auto; */
+    font-size: 19px;
+}
+
+.a_tag h1{
+    margin: auto;
+}
+
+.dropdown button{
+    background-color: #f6efe8;
+    color: black;
+    border: none;
+    margin-top: -8px;
+}
+.dropdown button:hover{
+    background-color: #f6efe8;
+    color: black;
+}
+.contact_icon_p svg{
+    margin-top: 9px;
+    margin-right: 20px;
+}
+
